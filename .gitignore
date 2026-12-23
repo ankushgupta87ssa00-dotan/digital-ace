@@ -1,0 +1,46 @@
+# Local-only directories (not part of the deployed frontend)
+New/
+.github/
+.worktrees/
+ponytail/
+.gitnexus/
+.opencode/
+assets/
+test/
+tailwind.input.css
+UI-SPEC.md
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env/secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Node
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Build/test
+coverage/
+.playwright-report/
+test-results/
+
+# Supabase local
+supabase/.temp/
